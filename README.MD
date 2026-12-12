@@ -84,6 +84,4 @@ ViT-B/16 sedikit lebih baik, tapi selisihnya kecil dan hanya dari satu kali perc
 2. Buka notebook di Google Colab, aktifkan GPU (T4).
 3. Sesuaikan path dataset, lalu jalankan semua sel dari atas ke bawah.
 
-## Penulis
 
-[Nama] · [NIM] · [Kelas / Kelompok]
